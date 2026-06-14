@@ -17,3 +17,5 @@
 ## History
 
 <!-- Keep this updated. Earliest to latest -->
+
+- 2026-06-14: Initial Next.js 16 + Tailwind v4 setup committed and pushed to remote.
